@@ -1,8 +1,10 @@
 <h1 align="center">Hi, I'm Muhammad Waqar 👋</h1>
 
+<h3 align="center">Full-Stack Engineer · React, Angular, Node.js &amp; GenAI</h3>
+
 <p align="center">
-  <b>Full-Stack Engineer</b> · 5+ years building scalable web, mobile and GenAI-powered products<br />
-  📍 Islamabad, Pakistan
+  5+ years building scalable, high-performance web and mobile products, from government platforms to AI-powered apps.<br />
+  📍 Islamabad, Pakistan &nbsp;·&nbsp; 💼 Senior Software Engineer at Techlogix
 </p>
 
 <p align="center">
@@ -15,9 +17,25 @@
 
 ## 👨‍💻 About me
 
-I'm a Full-Stack Engineer with a strong focus on frontend, working across React.js, Angular, Next.js and React Native, with backend services in Node.js, Express.js and NestJS. I also build GenAI-powered applications: integrating LLMs, building AI agents and agentic workflows. I work in Agile teams alongside designers, QA engineers, backend developers and product stakeholders.
+I'm a Full-Stack Engineer with a strong focus on frontend. I build with React.js, Angular, Next.js and React Native, and back them with Node.js, Express.js and NestJS services. I also build GenAI-powered applications: integrating LLMs, building AI agents and agentic workflows. I work in Agile teams alongside designers, QA engineers, backend developers and product stakeholders.
 
-Currently a **Senior Software Engineer at Techlogix**, working on enterprise-scale features for the SECP LEAP platform.
+## ⚡ Impact at a glance
+
+- **Enterprise scale:** building features for **SECP LEAP**, the company-registration portal of the Securities and Exchange Commission of Pakistan.
+- **Faster apps:** improved API response times by **~20%** and frontend performance by **~25%** through query optimization, optimized rendering, lazy loading and code splitting.
+- **GenAI in production:** built a full-stack AI chatbot (React.js, NestJS, LangGraph, AWS Bedrock) with real-time conversations and tool-based interactions.
+- **Large-scale file handling:** implemented Amazon S3 multipart upload strategies for reliable large-file uploads.
+- **Quality and delivery:** unit and system testing, continuous integration, and Azure DevOps in Agile/Scrum teams.
+
+## 🧭 Experience
+
+| Role | Company | Period |
+| --- | --- | --- |
+| **Senior Software Engineer** | Techlogix Pakistan (Pvt.) Ltd. | Feb 2026 – Present |
+| **Full-Stack Engineer** | iENGINEERING (Pvt.) Ltd. | Mar 2024 – Feb 2026 |
+| **Full-Stack Engineer** | Fusion Startup Engineering Studio (formerly NOVA) | Feb 2022 – Mar 2024 |
+
+The full breakdown of each role is on my [portfolio](https://muhammad-waqar-dev.vercel.app/#experience).
 
 ## 🎯 What I focus on
 
@@ -41,14 +59,23 @@ Currently a **Senior Software Engineer at Techlogix**, working on enterprise-sca
 
 ## 🚀 Featured projects
 
-| Project | What it is | Stack | Links |
-| --- | --- | --- | --- |
-| **SECP LEAP** | A government portal for the Securities and Exchange Commission of Pakistan: online company registration, name reservation, statutory filings and compliance. | Angular, TypeScript, Angular Material, RESTful APIs | [Live](https://leap.secp.gov.pk/#/landing-page) |
-| **Transconomy Roadmap** | An AI-powered platform that builds accurate roadway asset inventories meeting U.S. national and state standards. I built its dashboards for classifying and managing traffic signs and other roadway assets. | React.js, Node.js, NestJS, JavaScript, Microsoft SQL Server | [Live](https://transconomy.com/) |
-| **AI-Powered Chatbot** | A full-stack chatbot with real-time conversations, LLM integration and tool-based AI interactions. | React.js, NestJS, LangGraph, AWS Bedrock | [Live](https://transconomy.com/) |
-| **Thrift** | Helps people quickly see if a second-hand item is worth selling online, and where, using listing prices, sold prices and marketplace fees. | React.js, Node.js, Express.js, MySQL, Material UI, SASS, Jest | [Code](https://github.com/MuhammadWaqar320/thrift) |
-| **Resurgence Novel** | A mobile app with an extensive library of books and personal collection management, plus a React.js admin dashboard. | React Native, React.js, TypeScript, Firebase, Jest | No longer on Google Play |
-| **Portfolio** | This is my personal site: React 19, TypeScript, Vite and Tailwind v4, with a Formspree-backed contact form and CI on every push. | React, TypeScript, Vite, Tailwind CSS | [Live](https://muhammad-waqar-dev.vercel.app) · [Code](https://github.com/MuhammadWaqar320/portfolio) |
+- **[SECP LEAP](https://leap.secp.gov.pk/#/landing-page)**: a government portal for the Securities and Exchange Commission of Pakistan: online company registration, name reservation, statutory filings and compliance.<br />
+  `Angular` `TypeScript` `Angular Material` `RESTful APIs`
+
+- **[Transconomy Roadmap](https://transconomy.com/)**: an AI-powered platform that builds accurate roadway asset inventories meeting U.S. national and state standards. I built its dashboards for classifying and managing traffic signs and other roadway assets.<br />
+  `React.js` `Node.js` `NestJS` `JavaScript` `Microsoft SQL Server`
+
+- **[AI-Powered Chatbot](https://transconomy.com/)**: a full-stack chatbot with real-time conversations, LLM integration and tool-based AI interactions.<br />
+  `React.js` `NestJS` `LangGraph` `AWS Bedrock`
+
+- **[Thrift](https://github.com/MuhammadWaqar320/thrift)**: helps people quickly see if a second-hand item is worth selling online, and where, using listing prices, sold prices and marketplace fees.<br />
+  `React.js` `Node.js` `Express.js` `MySQL` `Material UI` `SASS` `Jest`
+
+- **Resurgence Novel**: a mobile app with an extensive library of books and personal collection management, plus a React.js admin dashboard. *No longer on Google Play.*<br />
+  `React Native` `React.js` `TypeScript` `Firebase` `Jest`
+
+- **[Portfolio](https://muhammad-waqar-dev.vercel.app)** ([code](https://github.com/MuhammadWaqar320/portfolio)): my personal site, with a Formspree-backed contact form and CI on every push.<br />
+  `React 19` `TypeScript` `Vite` `Tailwind CSS`
 
 Most of this work was done for employers or clients, so the code is private. The write-ups are on my [portfolio](https://muhammad-waqar-dev.vercel.app/#projects).
 
@@ -60,4 +87,4 @@ Most of this work was done for employers or clients, so the code is private. The
 
 ## 📫 Get in touch
 
-The best ways to reach me are through my [portfolio contact form](https://muhammad-waqar-dev.vercel.app/#contact) or [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-195546207).
+I'm happy to talk about frontend architecture, GenAI features or full-stack product work. The best ways to reach me are my [portfolio contact form](https://muhammad-waqar-dev.vercel.app/#contact) or [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-195546207).
