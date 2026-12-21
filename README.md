@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://waqar-fullstack.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-waqar--fullstack.vercel.app-9bd9b8?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+  <a href="https://muhammad-waqar-dev.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-muhammad--waqar--dev.vercel.app-9bd9b8?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+  <a href="https://muhammad-waqar-dev.vercel.app/M_Waqar_Full_Stack.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-Download%20CV-1f2937?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/muhammad-waqar-195546207"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
@@ -47,9 +48,9 @@ Currently a **Senior Software Engineer at Techlogix**, working on enterprise-sca
 | **AI-Powered Chatbot** | A full-stack chatbot with real-time conversations, LLM integration and tool-based AI interactions. | React.js, NestJS, LangGraph, AWS Bedrock | [Live](https://transconomy.com/) |
 | **Thrift** | Helps people quickly see if a second-hand item is worth selling online, and where, using listing prices, sold prices and marketplace fees. | React.js, Node.js, Express.js, MySQL, Material UI, SASS, Jest | [Code](https://github.com/MuhammadWaqar320/thrift) |
 | **Resurgence Novel** | A mobile app with an extensive library of books and personal collection management, plus a React.js admin dashboard. | React Native, React.js, TypeScript, Firebase, Jest | No longer on Google Play |
-| **Portfolio** | This is my personal site: React 19, TypeScript, Vite and Tailwind v4, with a Formspree-backed contact form and CI on every push. | React, TypeScript, Vite, Tailwind CSS | [Live](https://waqar-fullstack.vercel.app) · [Code](https://github.com/MuhammadWaqar320/portfolio) |
+| **Portfolio** | This is my personal site: React 19, TypeScript, Vite and Tailwind v4, with a Formspree-backed contact form and CI on every push. | React, TypeScript, Vite, Tailwind CSS | [Live](https://muhammad-waqar-dev.vercel.app) · [Code](https://github.com/MuhammadWaqar320/portfolio) |
 
-Most of this work was done for employers or clients, so the code is private. The write-ups are on my [portfolio](https://waqar-fullstack.vercel.app/#projects).
+Most of this work was done for employers or clients, so the code is private. The write-ups are on my [portfolio](https://muhammad-waqar-dev.vercel.app/#projects).
 
 ## 🎓 Education & recognition
 
@@ -59,4 +60,4 @@ Most of this work was done for employers or clients, so the code is private. The
 
 ## 📫 Get in touch
 
-The best ways to reach me are through my [portfolio contact form](https://waqar-fullstack.vercel.app/#contact) or [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-195546207).
+The best ways to reach me are through my [portfolio contact form](https://muhammad-waqar-dev.vercel.app/#contact) or [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-195546207).
